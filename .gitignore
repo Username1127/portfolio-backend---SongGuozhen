@@ -1,0 +1,5 @@
+# 排除Node.js依赖文件夹
+node_modules/
+
+# 排除环境变量文件（.env包含敏感信息，如数据库密码，不能上传到GitHub）
+.env
